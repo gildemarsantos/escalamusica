@@ -179,7 +179,32 @@ const bancoEscalas = {
         { "dia": "29 (domingo)", "horario": "07 horas", "equipe": "Ana Luiza", "observacao": "Missa da Manhã - Encontro MECE", "destaque": true },
         { "dia": "29 (domingo)", "horario": "19 horas", "equipe": "Nova Canção", "observacao": "Missa da Noite", "destaque": true },
         { "dia": "30 (segunda)", "horario": "19 horas", "equipe": "Gil", "observacao": "Missa semanal", "destaque": false }
-    ], dezembro: []
+    ],
+    dezembro: [
+        { "dia": "01 (terça)", "horario": "19 horas", "equipe": "Stefani", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "04 (sexta)", "horario": "18h30", "equipe": "Cristina", "observacao": "-", "destaque": false },
+        { "dia": "06 (domingo)", "horario": "07 horas", "equipe": "Cristina", "observacao": "Missa da Manhã", "destaque": true },
+        { "dia": "06 (domingo)", "horario": "19 horas", "equipe": "Coral das Crianças", "observacao": "Missa da Noite", "destaque": true },
+        { "dia": "07 (segunda)", "horario": "19 horas", "equipe": "Providência Divina", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "08 (terça)", "horario": "19 horas", "equipe": "Gil", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "11 (sexta)", "horario": "19 horas", "equipe": "Gil", "observacao": "-", "destaque": false },
+        { "dia": "13 (domingo)", "horario": "07 horas", "equipe": "Nova Canção", "observacao": "Missa da Manhã", "destaque": true },
+        { "dia": "13 (domingo)", "horario": "19 horas", "equipe": "Novo Ser", "observacao": "Missa da Noite", "destaque": true },
+        { "dia": "14 (segunda)", "horario": "19 horas", "equipe": "Stefani", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "15 (terça)", "horario": "19 horas", "equipe": "Providência Divina", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "18 (sexta)", "horario": "19 horas", "equipe": "Gil", "observacao": "-", "destaque": false },
+        { "dia": "20 (domingo)", "horario": "07 horas", "equipe": "Kairós", "observacao": "Missa da Manhã", "destaque": true },
+        { "dia": "20 (domingo)", "horario": "19 horas", "equipe": "Providência", "observacao": "Missa da Noite", "destaque": true },
+        { "dia": "21 (segunda)", "horario": "19 horas", "equipe": "Gil", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "22 (terça)", "horario": "19 horas", "equipe": "Stefani", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "24 (quinta)", "horario": "19 horas", "equipe": "A definir", "observacao": "Natal", "destaque": true },
+        { "dia": "25 (sexta)", "horario": "19 horas", "equipe": "A definir", "observacao": "-", "destaque": false },
+        { "dia": "27 (domingo)", "horario": "07 horas", "equipe": "Providência Divina", "observacao": "Missa da Manhã", "destaque": true },
+        { "dia": "27 (domingo)", "horario": "19 horas", "equipe": "Nova Canção", "observacao": "Missa da Noite", "destaque": true },
+        { "dia": "28 (segunda)", "horario": "19 horas", "equipe": "Gil", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "29 (terça)", "horario": "19 horas", "equipe": "Providência Divina", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "01/01/27 (sexta)", "horario": "19 horas", "equipe": "A Definir", "observacao": "Santa Maria Mãe de Deus", "destaque": true }
+    ]
 };
 
 // Mapeamento para traduzir o número do sistema para a chave do nosso banco
