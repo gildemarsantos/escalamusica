@@ -197,13 +197,14 @@ const bancoEscalas = {
         { "dia": "20 (domingo)", "horario": "19 horas", "equipe": "Providência", "observacao": "Missa da Noite", "destaque": true },
         { "dia": "21 (segunda)", "horario": "19 horas", "equipe": "Gil", "observacao": "Missa semanal", "destaque": false },
         { "dia": "22 (terça)", "horario": "19 horas", "equipe": "Stefani", "observacao": "Missa semanal", "destaque": false },
-        { "dia": "24 (quinta)", "horario": "19 horas", "equipe": "A definir", "observacao": "Natal", "destaque": true },
-        { "dia": "25 (sexta)", "horario": "19 horas", "equipe": "A definir", "observacao": "-", "destaque": false },
+        { "dia": "24 (quinta)", "horario": "19 horas", "equipe": "Coral Crianças - Catedral", "observacao": "Natal", "destaque": true },
+        { "dia": "25 (sexta)", "horario": "19 horas", "equipe": "Não haverá Missa", "observacao": "-", "destaque": false },
         { "dia": "27 (domingo)", "horario": "07 horas", "equipe": "Providência Divina", "observacao": "Missa da Manhã", "destaque": true },
         { "dia": "27 (domingo)", "horario": "19 horas", "equipe": "Nova Canção", "observacao": "Missa da Noite", "destaque": true },
         { "dia": "28 (segunda)", "horario": "19 horas", "equipe": "Gil", "observacao": "Missa semanal", "destaque": false },
         { "dia": "29 (terça)", "horario": "19 horas", "equipe": "Providência Divina", "observacao": "Missa semanal", "destaque": false },
-        { "dia": "01/01/27 (sexta)", "horario": "19 horas", "equipe": "A Definir", "observacao": "Santa Maria Mãe de Deus", "destaque": true }
+        { "dia": "31 (Quinta)", "horario": "19 horas", "equipe": "Novo Ser", "observacao": "Santa Maria Mãe de Deus", "destaque": true },
+        { "dia": "01/01/27 (sexta)", "horario": "19 horas", "equipe": "Não Haverá Missa", "observacao": "Santa Maria Mãe de Deus", "destaque": true }
     ]
 };
 
@@ -258,15 +259,18 @@ function mudarMes(mesSelecionado) {
     const nomeMesAtual = mesesChaves[numeroMesAtual]; // 'maio', 'junho'...
 
     dados.forEach(item => {
-        // Extrai o número do dia da escala (pega os 2 primeiros caracteres. Ex: "03/05" vira 3)
+        // Extrai o número do dia da escala
         const diaDaMissa = parseInt(item.dia.substring(0, 2));
+
+        // Impede que datas do ano seguinte (ex: /27) sejam riscadas em dezembro
+        const ehProximoAno = item.dia.includes('/27');
 
         // TESTE INTELIGENTE: A missa já passou? 
         const mesJaPassou = mesesChaves.indexOf(mesSelecionado) < numeroMesAtual;
         const diaJaPassouNoMesAtual = (mesSelecionado === nomeMesAtual && diaDaMissa < diaAtual);
 
-        const missaConcluida = mesJaPassou || diaJaPassouNoMesAtual;
-
+        const missaConcluida = !ehProximoAno && (mesJaPassou || diaJaPassouNoMesAtual);
+        
         // --- CLASSES VISUAIS BASEADAS NO STATUS ---
         const estiloCard = missaConcluida
             ? "bg-gray-100 text-gray-400 opacity-50 grayscale border border-gray-300"
