@@ -202,7 +202,7 @@ const bancoEscalas = {
         { "dia": "27 (domingo)", "horario": "07 horas", "equipe": "Providência Divina", "observacao": "Missa da Manhã", "destaque": true },
         { "dia": "27 (domingo)", "horario": "19 horas", "equipe": "Nova Canção", "observacao": "Missa da Noite", "destaque": true },
         { "dia": "28 (segunda)", "horario": "19 horas", "equipe": "Gil", "observacao": "Missa semanal", "destaque": false },
-        { "dia": "29 (terça)", "horario": "19 horas", "equipe": "Providência Divina", "observacao": "Missa semanal", "destaque": false },
+        { "dia": "29 (terça)", "horario": "19 horas", "equipe": "Providência Divina", "observacao": "Missa da Família Dizimista", "destaque": false },
         { "dia": "31 (Quinta)", "horario": "19 horas", "equipe": "Novo Ser", "observacao": "Santa Maria Mãe de Deus", "destaque": true },
         { "dia": "01/01/27 (sexta)", "horario": "19 horas", "equipe": "Não Haverá Missa", "observacao": "Santa Maria Mãe de Deus", "destaque": true }
     ]
@@ -270,7 +270,7 @@ function mudarMes(mesSelecionado) {
         const diaJaPassouNoMesAtual = (mesSelecionado === nomeMesAtual && diaDaMissa < diaAtual);
 
         const missaConcluida = !ehProximoAno && (mesJaPassou || diaJaPassouNoMesAtual);
-        
+
         // --- CLASSES VISUAIS BASEADAS NO STATUS ---
         const estiloCard = missaConcluida
             ? "bg-gray-100 text-gray-400 opacity-50 grayscale border border-gray-300"
